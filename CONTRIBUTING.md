@@ -2,6 +2,30 @@
 
 Thank you for your interest in contributing to Voicebox! This document provides guidelines and instructions for contributing.
 
+## Working in this fork
+
+This is a working copy of [Voicebox](https://github.com/jamiepine/voicebox). Check the upstream issue list, active pull requests and contribution rules before proposing a change there. A local branch can contain work that has not shipped upstream. Name the exact branch or commit you tested.
+
+### Choose one problem
+
+Start with the task that failed or the instruction that confused you. Combine related symptoms in one report. Explain who would benefit from a proposal and what a successful result would look like. Discuss large interface or format changes before building them.
+
+### Show what happened
+
+Give the environment, version, shortest reproduction, expected and observed results, and frequency when known. Incomplete reports are welcome. Distinguish a source observation from a run, and describe gaps instead of guessing. For a documentation problem, point to the first unworkable step.
+
+For audio problems, name the engine, device, model and output format. Try the same short, original sentence twice and note where the behavior changes. For Stories, report the clip order and whether the issue is heard in preview, export or both.
+
+Use the [setup instructions](#getting-started) and [testing notes](#testing) below. For changes to packaging or automation, distinguish local checks, hosted checks and an actual installed build.
+
+### Share evidence safely
+
+Use synthetic speech or your own authorized sample. Hide private library entries, microphone histories and local paths. Never upload someone else’s voice as a fixture without permission. Capture the relevant task with a clean example. Add meaningful alt text and a caption that explains the result. If a screenshot cannot show the behavior, add a small test or text output. Report sensitive flaws through the upstream project's private security channel.
+
+### Request review
+
+Keep the diff focused and link any related work. Report exact checks, observed results and untested cases. Where practical, include a regression that fails on the old version. For documentation, verify links, examples and the rendered page. The human author reviews all changes, including AI-assisted work, and takes responsibility for the result before marking a draft ready. Follow the target repository's own terms and review process.
+
 ## Code of Conduct
 
 - Be respectful and inclusive

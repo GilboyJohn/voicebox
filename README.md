@@ -36,6 +36,8 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/jamiepine/voicebox">Upstream project</a> •
+  <a href="CONTRIBUTING.md">Contribute to this fork</a> •
   <a href="https://voicebox.sh">voicebox.sh</a> •
   <a href="https://docs.voicebox.sh">Docs</a> •
   <a href="#download">Download</a> •
@@ -49,25 +51,29 @@
 
 <p align="center">
   <a href="https://voicebox.sh">
-    <img src=".github/assets/app-screenshot-1.webp" alt="Voicebox App Screenshot" width="800" />
+    <img src=".github/assets/app-screenshot-1.webp" alt="Voice profiles sit alongside recent speech clips and a waveform for checking playback." width="1000" />
   </a>
 </p>
 
 <p align="center">
-  <em>Click the image above to watch the demo video on <a href="https://voicebox.sh">voicebox.sh</a></em>
+  <em>Pick a profile and listen to a generated take. Watch the upstream demo on <a href="https://voicebox.sh">voicebox.sh</a></em>
 </p>
 
 <br/>
 
 <p align="center">
-  <img src=".github/assets/app-screenshot-2.webp" alt="Voicebox Screenshot 2" width="800" />
+  <img src=".github/assets/app-screenshot-2.webp" alt="The Stories editor arranges clips for multiple speakers along a timeline." width="800" /><br>
+  <sub>Arrange dialogue in Stories and check the pauses between speakers before exporting.</sub>
 </p>
 
 <p align="center">
-  <img src=".github/assets/app-screenshot-3.webp" alt="Voicebox Screenshot 3" width="800" />
+  <img src=".github/assets/app-screenshot-3.webp" alt="The voice profile form pairs a reference recording with its transcript and a language selection." width="800" /><br>
+  <sub>Create a profile from an authorized sample. Match the reference text to the words in the recording.</sub>
 </p>
 
 <br/>
+
+This is a [Voicebox](https://github.com/jamiepine/voicebox) contribution fork. Download counts, release announcements and sponsorships below refer to the upstream project.
 
 ## What's new in 0.7
 
@@ -546,5 +552,7 @@ Voicebox's source code is MIT licensed; see [LICENSE](LICENSE). The distributed 
 ---
 
 <p align="center">
+  <a href="https://github.com/jamiepine/voicebox">Upstream project</a> •
+  <a href="CONTRIBUTING.md">Contribute to this fork</a> •
   <a href="https://voicebox.sh">voicebox.sh</a>
 </p>
